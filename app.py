@@ -2,7 +2,7 @@ import os
 from functools import wraps
 from flask import Flask, jsonify, render_template, request, session, redirect, url_for
 
-app = Flask(__name__)
+app = Flask(__name__, template_folder=".")
 app.secret_key = os.environ.get('SECRET_KEY', 'change-this-before-deploying')
 ADMIN_PASSWORD = os.environ.get('ADMIN_PASSWORD')
 
